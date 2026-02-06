@@ -1,0 +1,23 @@
+{
+  "name": "ventu-renewable-assignment",
+  "version": "1.0.0",
+  "description": "Recycling Production Line Manager Selection System",
+  "main": "index.js",
+  "scripts": {
+    "generate-candidates": "node scripts/generate-candidates.js",
+    "evaluate-candidates": "node scripts/mock-ai-evaluator.js",
+    "generate-all": "npm run generate-candidates && npm run evaluate-candidates",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "recycling",
+    "candidate-ranking",
+    "ai-evaluation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1"
+  }
+}

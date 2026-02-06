@@ -1,0 +1,1072 @@
+[
+  {
+    "id": 1,
+    "name": "Felipa Swaniawski",
+    "email": "felipa_swaniawski75@hotmail.com",
+    "phone": "+1-285-645-3420",
+    "experience_years": 3,
+    "skills": "[\"Contamination Control\",\"MRF Operations\",\"Waste Management\",\"Safety Compliance\",\"Waste Stream Analysis\",\"Decision Making\",\"Employee Training\",\"Performance Management\",\"Strategic Planning\",\"Stakeholder Engagement\",\"Life Cycle Assessment\",\"Sustainability Reporting\",\"Green Technology\",\"Zero Waste Programs\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"Lean Six Sigma Black Belt\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 47.2,
+    "sustainability_score": 83.26,
+    "team_motivation_score": 86.83,
+    "total_score": 72.43,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 2,
+    "name": "Luz Ryan",
+    "email": "luz.ryan@gmail.com",
+    "phone": "+1-154-563-0300",
+    "experience_years": 5,
+    "skills": "[\"ISO 14001\",\"Safety Compliance\",\"Decision Making\",\"Communication\",\"Problem Solving\",\"Carbon Footprint Reduction\",\"Resource Efficiency\"]",
+    "education": "Bachelor of Science in Chemical Engineering",
+    "certifications": "[\"Lean Six Sigma Green Belt\",\"Certified Recycling Professional (CRP)\"]",
+    "crisis_management_score": 53.53,
+    "sustainability_score": 53.69,
+    "team_motivation_score": 45.38,
+    "total_score": 50.87,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "id": 3,
+    "name": "Carmine Conn",
+    "email": "carmine_conn43@gmail.com",
+    "phone": "+1-767-985-4403",
+    "experience_years": 2,
+    "skills": "[\"Waste Management\",\"Process Optimization\",\"MRF Operations\",\"Safety Compliance\",\"Stakeholder Engagement\",\"Team Leadership\",\"Life Cycle Assessment\",\"Sustainability Reporting\"]",
+    "education": "Bachelor of Science in Mechanical Engineering",
+    "certifications": "[\"Certified Hazardous Materials Manager (CHMM)\",\"Certified Safety Professional (CSP)\"]",
+    "crisis_management_score": 56.87,
+    "sustainability_score": 48.52,
+    "team_motivation_score": 40.07,
+    "total_score": 48.49,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "Limited industry experience may require additional mentoring",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 2 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "id": 4,
+    "name": "Alene Morissette",
+    "email": "alene_morissette@yahoo.com",
+    "phone": "+1-511-266-2947",
+    "experience_years": 5,
+    "skills": "[\"Waste Management\",\"Quality Control\",\"Recycling Operations\",\"Performance Management\",\"Employee Training\",\"Climate Action\",\"Resource Efficiency\"]",
+    "education": "Bachelor of Science in Industrial Engineering",
+    "certifications": "[\"Certified Safety Professional (CSP)\",\"Environmental Management Systems (EMS)\"]",
+    "crisis_management_score": 33.53,
+    "sustainability_score": 68.01,
+    "team_motivation_score": 51.36,
+    "total_score": 50.97,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "id": 5,
+    "name": "Bessie Feil-Lehner",
+    "email": "bessie.feil-lehner70@gmail.com",
+    "phone": "+1-400-560-0809",
+    "experience_years": 12,
+    "skills": "[\"Equipment Maintenance\",\"ISO 14001\",\"Quality Control\",\"Waste Stream Analysis\",\"Process Optimization\",\"Material Sorting\",\"Employee Training\",\"Strategic Planning\",\"Performance Management\",\"Problem Solving\",\"Sustainability Reporting\",\"Carbon Footprint Reduction\"]",
+    "education": "Bachelor of Business Administration",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Green Belt\",\"Project Management Professional (PMP)\",\"Lean Six Sigma Black Belt\",\"Environmental Management Systems (EMS)\"]",
+    "crisis_management_score": 85.31,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 95.1,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 12 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 12 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 6,
+    "name": "Kayli Ratke-Howe",
+    "email": "kayli_ratke-howe@gmail.com",
+    "phone": "+1-716-772-9323",
+    "experience_years": 9,
+    "skills": "[\"Process Optimization\",\"MRF Operations\",\"Waste Management\",\"Quality Control\",\"Material Sorting\",\"Recycling Operations\",\"Conflict Resolution\",\"Performance Management\",\"Decision Making\",\"Life Cycle Assessment\",\"Carbon Footprint Reduction\",\"Environmental Impact Assessment\",\"Circular Economy\"]",
+    "education": "Bachelor of Science in Environmental Science",
+    "certifications": "[\"Project Management Professional (PMP)\",\"ISO 14001 Lead Auditor\",\"Environmental Management Systems (EMS)\",\"Certified Recycling Professional (CRP)\",\"Certified Hazardous Materials Manager (CHMM)\"]",
+    "crisis_management_score": 68.13,
+    "sustainability_score": 100,
+    "team_motivation_score": 81.74,
+    "total_score": 83.29,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 7,
+    "name": "Vidal Williamson",
+    "email": "vidal.williamson17@hotmail.com",
+    "phone": "+1-752-884-3960",
+    "experience_years": 10,
+    "skills": "[\"Safety Compliance\",\"Waste Management\",\"Production Planning\",\"Quality Control\",\"Problem Solving\",\"Team Leadership\",\"Circular Economy\",\"Life Cycle Assessment\",\"Climate Action\"]",
+    "education": "Diploma in Waste Management",
+    "certifications": "[\"Certified Recycling Professional (CRP)\",\"Environmental Management Systems (EMS)\",\"OSHA Safety Certification\",\"Solid Waste Association of North America (SWANA)\"]",
+    "crisis_management_score": 73.73,
+    "sustainability_score": 100,
+    "team_motivation_score": 68.41,
+    "total_score": 80.71,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "id": 8,
+    "name": "Alejandra Ferry",
+    "email": "alejandra.ferry66@hotmail.com",
+    "phone": "+1-361-382-9823",
+    "experience_years": 11,
+    "skills": "[\"Contamination Control\",\"Recycling Operations\",\"Production Planning\",\"Safety Compliance\",\"Quality Control\",\"Process Optimization\",\"Team Leadership\",\"Problem Solving\",\"Budget Management\",\"Conflict Resolution\",\"Communication\",\"Carbon Footprint Reduction\",\"Green Technology\",\"Environmental Impact Assessment\"]",
+    "education": "Bachelor of Science in Environmental Science",
+    "certifications": "[\"Lean Six Sigma Black Belt\",\"Environmental Management Systems (EMS)\",\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 88.66,
+    "sustainability_score": 90.81,
+    "team_motivation_score": 100,
+    "total_score": 93.16,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 11 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 11 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 9,
+    "name": "Katlynn Wunsch-Ondricka",
+    "email": "katlynn.wunsch-ondricka@hotmail.com",
+    "phone": "+1-298-799-6113",
+    "experience_years": 9,
+    "skills": "[\"Production Planning\",\"Environmental Regulations\",\"Problem Solving\",\"Stakeholder Engagement\",\"Team Leadership\",\"Budget Management\",\"Climate Action\",\"Environmental Impact Assessment\",\"Renewable Energy\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Certified Hazardous Materials Manager (CHMM)\",\"Certified Safety Professional (CSP)\",\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 83.82,
+    "sustainability_score": 100,
+    "team_motivation_score": 84.36,
+    "total_score": 89.39,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 10,
+    "name": "Pink Kiehn",
+    "email": "pink.kiehn@hotmail.com",
+    "phone": "+1-200-758-9617",
+    "experience_years": 5,
+    "skills": "[\"Six Sigma\",\"Safety Compliance\",\"Waste Management\",\"Material Sorting\",\"Quality Control\",\"Problem Solving\",\"Budget Management\",\"Team Leadership\",\"Conflict Resolution\",\"Climate Action\"]",
+    "education": "Bachelor of Science in Chemical Engineering",
+    "certifications": "[\"Project Management Professional (PMP)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 54.42,
+    "sustainability_score": 27.44,
+    "team_motivation_score": 86.66,
+    "total_score": 56.17,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 11,
+    "name": "Jacinthe Paucek",
+    "email": "jacinthe.paucek@hotmail.com",
+    "phone": "+1-496-913-5973",
+    "experience_years": 8,
+    "skills": "[\"Six Sigma\",\"Waste Management\",\"Waste Stream Analysis\",\"Safety Compliance\",\"Contamination Control\",\"Lean Manufacturing\",\"Performance Management\",\"Team Leadership\",\"Conflict Resolution\",\"Circular Economy\",\"Climate Action\"]",
+    "education": "Master of Business Administration",
+    "certifications": "[\"Certified Hazardous Materials Manager (CHMM)\",\"ISO 14001 Lead Auditor\"]",
+    "crisis_management_score": 59.77,
+    "sustainability_score": 83.98,
+    "team_motivation_score": 80.47,
+    "total_score": 74.74,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 8 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 8 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 12,
+    "name": "Veda Friesen",
+    "email": "veda_friesen@yahoo.com",
+    "phone": "+1-660-025-3147",
+    "experience_years": 3,
+    "skills": "[\"Six Sigma\",\"Waste Management\",\"MRF Operations\",\"Safety Compliance\",\"Recycling Operations\",\"Lean Manufacturing\",\"Budget Management\",\"Problem Solving\",\"Climate Action\"]",
+    "education": "Bachelor of Science in Industrial Engineering",
+    "certifications": "[\"Lean Six Sigma Black Belt\",\"OSHA Safety Certification\"]",
+    "crisis_management_score": 53.6,
+    "sustainability_score": 30.73,
+    "team_motivation_score": 41.69,
+    "total_score": 42.01,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "id": 13,
+    "name": "Lizeth Kulas",
+    "email": "lizeth.kulas31@gmail.com",
+    "phone": "+1-928-305-1605",
+    "experience_years": 6,
+    "skills": "[\"Waste Management\",\"Lean Manufacturing\",\"Decision Making\",\"Team Leadership\",\"Life Cycle Assessment\",\"Sustainability Reporting\"]",
+    "education": "Master of Science in Sustainability",
+    "certifications": "[\"Project Management Professional (PMP)\",\"ISO 14001 Lead Auditor\"]",
+    "crisis_management_score": 41.45,
+    "sustainability_score": 82.81,
+    "team_motivation_score": 63.34,
+    "total_score": 62.53,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 6 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 6 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "id": 14,
+    "name": "Gabrielle Torp",
+    "email": "gabrielle.torp@yahoo.com",
+    "phone": "+1-101-577-6375",
+    "experience_years": 15,
+    "skills": "[\"Waste Management\",\"Equipment Maintenance\",\"ISO 14001\",\"Six Sigma\",\"Stakeholder Engagement\",\"Problem Solving\",\"Team Leadership\",\"Performance Management\",\"Conflict Resolution\",\"Zero Waste Programs\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"Certified Hazardous Materials Manager (CHMM)\",\"Certified Recycling Professional (CRP)\",\"ISO 14001 Lead Auditor\",\"Project Management Professional (PMP)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 84.3,
+    "sustainability_score": 97.03,
+    "team_motivation_score": 100,
+    "total_score": 93.78,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 15 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 15 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 15,
+    "name": "Charlene Batz",
+    "email": "charlene.batz@yahoo.com",
+    "phone": "+1-431-422-0251",
+    "experience_years": 12,
+    "skills": "[\"Safety Compliance\",\"Contamination Control\",\"Equipment Maintenance\",\"Process Optimization\",\"Six Sigma\",\"Quality Control\",\"Decision Making\",\"Problem Solving\",\"Budget Management\",\"Conflict Resolution\",\"Stakeholder Engagement\",\"Life Cycle Assessment\",\"Environmental Impact Assessment\",\"Green Technology\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 94.38,
+    "sustainability_score": 93.54,
+    "team_motivation_score": 94.22,
+    "total_score": 94.05,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 12 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 12 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 16,
+    "name": "Reuben Dooley",
+    "email": "reuben.dooley@yahoo.com",
+    "phone": "+1-026-953-9729",
+    "experience_years": 14,
+    "skills": "[\"Recycling Operations\",\"Production Planning\",\"Process Optimization\",\"Team Leadership\",\"Strategic Planning\",\"Conflict Resolution\",\"Environmental Impact Assessment\",\"Climate Action\",\"Carbon Footprint Reduction\",\"Circular Economy\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"Environmental Management Systems (EMS)\",\"Solid Waste Association of North America (SWANA)\",\"Certified Safety Professional (CSP)\",\"Certified Hazardous Materials Manager (CHMM)\",\"Project Management Professional (PMP)\",\"OSHA Safety Certification\"]",
+    "crisis_management_score": 87.03,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 95.68,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 17,
+    "name": "Vida Strosin",
+    "email": "vida.strosin@hotmail.com",
+    "phone": "+1-208-573-1336",
+    "experience_years": 10,
+    "skills": "[\"Environmental Regulations\",\"Process Optimization\",\"Contamination Control\",\"Material Sorting\",\"Communication\",\"Strategic Planning\",\"Performance Management\",\"Sustainability Reporting\",\"Environmental Impact Assessment\"]",
+    "education": "Master of Business Administration",
+    "certifications": "[\"Certified Safety Professional (CSP)\",\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Green Belt\",\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Black Belt\",\"Certified Recycling Professional (CRP)\"]",
+    "crisis_management_score": 67.72,
+    "sustainability_score": 100,
+    "team_motivation_score": 91.45,
+    "total_score": 86.39,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 18,
+    "name": "Adah Ratke",
+    "email": "adah.ratke@hotmail.com",
+    "phone": "+1-670-725-6801",
+    "experience_years": 17,
+    "skills": "[\"Process Optimization\",\"Quality Control\",\"ISO 14001\",\"Safety Compliance\",\"Production Planning\",\"Recycling Operations\",\"Stakeholder Engagement\",\"Team Leadership\",\"Strategic Planning\",\"Environmental Impact Assessment\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Green Belt\",\"Certified Recycling Professional (CRP)\"]",
+    "crisis_management_score": 84.46,
+    "sustainability_score": 96.49,
+    "team_motivation_score": 100,
+    "total_score": 93.65,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 19,
+    "name": "Leopold Lueilwitz",
+    "email": "leopold.lueilwitz20@yahoo.com",
+    "phone": "+1-937-705-2563",
+    "experience_years": 16,
+    "skills": "[\"MRF Operations\",\"Contamination Control\",\"Stakeholder Engagement\",\"Problem Solving\",\"Communication\",\"Performance Management\",\"Employee Training\",\"Environmental Impact Assessment\",\"Climate Action\",\"Life Cycle Assessment\"]",
+    "education": "Master of Science in Sustainability",
+    "certifications": "[\"Solid Waste Association of North America (SWANA)\",\"ISO 14001 Lead Auditor\",\"Certified Hazardous Materials Manager (CHMM)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 76.47,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 92.16,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 16 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 16 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 20,
+    "name": "Emmalee MacGyver",
+    "email": "emmalee_macgyver20@yahoo.com",
+    "phone": "+1-171-303-7244",
+    "experience_years": 19,
+    "skills": "[\"Safety Compliance\",\"Waste Stream Analysis\",\"Recycling Operations\",\"Employee Training\",\"Strategic Planning\",\"Conflict Resolution\",\"Sustainability Reporting\",\"Climate Action\",\"Zero Waste Programs\"]",
+    "education": "Bachelor of Science in Chemical Engineering",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Black Belt\"]",
+    "crisis_management_score": 72.2,
+    "sustainability_score": 100,
+    "team_motivation_score": 94.88,
+    "total_score": 89.03,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 19 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 19 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 21,
+    "name": "Darion Kirlin",
+    "email": "darion.kirlin@hotmail.com",
+    "phone": "+1-733-176-7307",
+    "experience_years": 9,
+    "skills": "[\"Equipment Maintenance\",\"ISO 14001\",\"Production Planning\",\"Problem Solving\",\"Employee Training\",\"Conflict Resolution\",\"Resource Efficiency\"]",
+    "education": "Bachelor of Business Administration",
+    "certifications": "[\"Environmental Management Systems (EMS)\",\"ISO 14001 Lead Auditor\",\"OSHA Safety Certification\",\"Certified Safety Professional (CSP)\"]",
+    "crisis_management_score": 73.72,
+    "sustainability_score": 78.17,
+    "team_motivation_score": 75.57,
+    "total_score": 75.82,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 22,
+    "name": "Estelle Beatty",
+    "email": "estelle_beatty30@yahoo.com",
+    "phone": "+1-563-761-0495",
+    "experience_years": 10,
+    "skills": "[\"Production Planning\",\"Safety Compliance\",\"Recycling Operations\",\"Contamination Control\",\"Lean Manufacturing\",\"Conflict Resolution\",\"Employee Training\",\"Sustainability Reporting\",\"Zero Waste Programs\",\"Carbon Footprint Reduction\",\"Renewable Energy\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"Lean Six Sigma Green Belt\",\"Solid Waste Association of North America (SWANA)\"]",
+    "crisis_management_score": 45.2,
+    "sustainability_score": 98.35,
+    "team_motivation_score": 76.52,
+    "total_score": 73.36,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 23,
+    "name": "Mohammad Sipes",
+    "email": "mohammad.sipes31@gmail.com",
+    "phone": "+1-443-565-1697",
+    "experience_years": 13,
+    "skills": "[\"Waste Management\",\"Material Sorting\",\"Performance Management\",\"Strategic Planning\",\"Employee Training\",\"Green Technology\",\"Circular Economy\",\"Resource Efficiency\",\"Climate Action\"]",
+    "education": "Master of Science in Sustainability",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Environmental Management Systems (EMS)\",\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Green Belt\"]",
+    "crisis_management_score": 45.23,
+    "sustainability_score": 100,
+    "team_motivation_score": 85.26,
+    "total_score": 76.83,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 13 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 13 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 24,
+    "name": "Jaiden Ritchie",
+    "email": "jaiden_ritchie75@hotmail.com",
+    "phone": "+1-706-693-5167",
+    "experience_years": 8,
+    "skills": "[\"Material Sorting\",\"Safety Compliance\",\"Waste Stream Analysis\",\"ISO 14001\",\"MRF Operations\",\"Waste Management\",\"Employee Training\",\"Communication\",\"Green Technology\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"OSHA Safety Certification\",\"Certified Recycling Professional (CRP)\",\"Lean Six Sigma Green Belt\",\"Certified Safety Professional (CSP)\",\"Project Management Professional (PMP)\"]",
+    "crisis_management_score": 71.68,
+    "sustainability_score": 76.53,
+    "team_motivation_score": 76.73,
+    "total_score": 74.98,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 8 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 8 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 25,
+    "name": "Davon McDermott",
+    "email": "davon.mcdermott6@yahoo.com",
+    "phone": "+1-700-445-3395",
+    "experience_years": 2,
+    "skills": "[\"Contamination Control\",\"Lean Manufacturing\",\"Team Leadership\",\"Budget Management\",\"Stakeholder Engagement\",\"Conflict Resolution\",\"Environmental Impact Assessment\",\"Sustainability Reporting\",\"Circular Economy\",\"Climate Action\"]",
+    "education": "Diploma in Waste Management",
+    "certifications": "[\"Environmental Management Systems (EMS)\"]",
+    "crisis_management_score": 25,
+    "sustainability_score": 90.56,
+    "team_motivation_score": 54.01,
+    "total_score": 56.52,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "Limited industry experience may require additional mentoring",
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 2 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "id": 26,
+    "name": "Raina Bauch",
+    "email": "raina.bauch7@yahoo.com",
+    "phone": "+1-137-033-4620",
+    "experience_years": 9,
+    "skills": "[\"Equipment Maintenance\",\"Quality Control\",\"Waste Management\",\"ISO 14001\",\"Environmental Regulations\",\"Conflict Resolution\",\"Decision Making\",\"Employee Training\",\"Team Leadership\",\"Circular Economy\",\"Climate Action\"]",
+    "education": "Diploma in Waste Management",
+    "certifications": "[\"OSHA Safety Certification\",\"Solid Waste Association of North America (SWANA)\",\"Lean Six Sigma Black Belt\",\"Environmental Management Systems (EMS)\",\"Certified Safety Professional (CSP)\"]",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 99.25,
+    "total_score": 99.75,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 27,
+    "name": "Vilma Wuckert",
+    "email": "vilma.wuckert@yahoo.com",
+    "phone": "+1-572-160-9926",
+    "experience_years": 18,
+    "skills": "[\"Waste Management\",\"Recycling Operations\",\"Production Planning\",\"Safety Compliance\",\"Performance Management\",\"Conflict Resolution\",\"Stakeholder Engagement\",\"Climate Action\",\"Resource Efficiency\",\"Environmental Impact Assessment\"]",
+    "education": "Master of Science in Sustainability",
+    "certifications": "[\"Project Management Professional (PMP)\",\"ISO 14001 Lead Auditor\",\"OSHA Safety Certification\",\"Lean Six Sigma Green Belt\",\"Certified Hazardous Materials Manager (CHMM)\"]",
+    "crisis_management_score": 95.2,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 98.4,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 18 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 18 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 28,
+    "name": "Liliana Pollich",
+    "email": "liliana.pollich@gmail.com",
+    "phone": "+1-454-875-3706",
+    "experience_years": 17,
+    "skills": "[\"Safety Compliance\",\"MRF Operations\",\"ISO 14001\",\"Performance Management\",\"Communication\",\"Sustainability Reporting\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Green Belt\",\"Certified Recycling Professional (CRP)\",\"Certified Safety Professional (CSP)\",\"Lean Six Sigma Black Belt\",\"Project Management Professional (PMP)\"]",
+    "crisis_management_score": 93.86,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 97.95,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 29,
+    "name": "Clyde O'Reilly",
+    "email": "clyde.oreilly@gmail.com",
+    "phone": "+1-737-252-4387",
+    "experience_years": 7,
+    "skills": "[\"Process Optimization\",\"Production Planning\",\"Lean Manufacturing\",\"Quality Control\",\"Safety Compliance\",\"Budget Management\",\"Problem Solving\",\"Team Leadership\",\"Conflict Resolution\",\"Performance Management\",\"Zero Waste Programs\",\"Climate Action\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"ISO 14001 Lead Auditor\"]",
+    "crisis_management_score": 67.05,
+    "sustainability_score": 72.95,
+    "team_motivation_score": 91.71,
+    "total_score": 77.24,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 7 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 7 years of experience and skills profile, this candidate shows adequate crisis management, good sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 30,
+    "name": "Teagan Bartell",
+    "email": "teagan.bartell@gmail.com",
+    "phone": "+1-240-393-5850",
+    "experience_years": 14,
+    "skills": "[\"Production Planning\",\"Process Optimization\",\"ISO 14001\",\"Contamination Control\",\"Quality Control\",\"Budget Management\",\"Strategic Planning\",\"Performance Management\",\"Decision Making\",\"Circular Economy\",\"Carbon Footprint Reduction\",\"Environmental Impact Assessment\"]",
+    "education": "Bachelor of Science in Mechanical Engineering",
+    "certifications": "[\"Lean Six Sigma Green Belt\",\"Certified Recycling Professional (CRP)\",\"OSHA Safety Certification\",\"Environmental Management Systems (EMS)\",\"Lean Six Sigma Black Belt\"]",
+    "crisis_management_score": 91.98,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 97.33,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 31,
+    "name": "Hardy Moen",
+    "email": "hardy_moen76@hotmail.com",
+    "phone": "+1-774-029-9758",
+    "experience_years": 20,
+    "skills": "[\"Equipment Maintenance\",\"Material Sorting\",\"Lean Manufacturing\",\"Production Planning\",\"Six Sigma\",\"Performance Management\",\"Employee Training\",\"Stakeholder Engagement\",\"Problem Solving\",\"Resource Efficiency\",\"Circular Economy\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Environmental Management Systems (EMS)\",\"Lean Six Sigma Green Belt\",\"Lean Six Sigma Black Belt\"]",
+    "crisis_management_score": 92.03,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 97.34,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 20 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 20 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 32,
+    "name": "Cordie Herman",
+    "email": "cordie_herman@gmail.com",
+    "phone": "+1-325-360-9276",
+    "experience_years": 14,
+    "skills": "[\"Six Sigma\",\"Equipment Maintenance\",\"ISO 14001\",\"Performance Management\",\"Team Leadership\",\"Strategic Planning\",\"Communication\",\"Conflict Resolution\",\"Life Cycle Assessment\"]",
+    "education": "Diploma in Waste Management",
+    "certifications": "[\"Certified Recycling Professional (CRP)\",\"Lean Six Sigma Green Belt\",\"Environmental Management Systems (EMS)\",\"ISO 14001 Lead Auditor\",\"Certified Hazardous Materials Manager (CHMM)\"]",
+    "crisis_management_score": 79.54,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 93.18,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 33,
+    "name": "Shad Walker",
+    "email": "shad_walker@gmail.com",
+    "phone": "+1-287-213-2881",
+    "experience_years": 18,
+    "skills": "[\"Safety Compliance\",\"Environmental Regulations\",\"Lean Manufacturing\",\"Production Planning\",\"Equipment Maintenance\",\"Team Leadership\",\"Strategic Planning\",\"Conflict Resolution\",\"Problem Solving\",\"Green Technology\",\"Climate Action\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"Environmental Management Systems (EMS)\",\"Certified Hazardous Materials Manager (CHMM)\",\"ISO 14001 Lead Auditor\",\"Certified Safety Professional (CSP)\"]",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 18 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 18 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 34,
+    "name": "Hollie Bashirian",
+    "email": "hollie.bashirian@hotmail.com",
+    "phone": "+1-007-292-2472",
+    "experience_years": 15,
+    "skills": "[\"Contamination Control\",\"MRF Operations\",\"Waste Stream Analysis\",\"Equipment Maintenance\",\"Material Sorting\",\"Environmental Regulations\",\"Team Leadership\",\"Communication\",\"Decision Making\",\"Stakeholder Engagement\",\"Budget Management\",\"Environmental Impact Assessment\",\"Circular Economy\",\"Carbon Footprint Reduction\"]",
+    "education": "Bachelor of Science in Environmental Science",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"OSHA Safety Certification\",\"Certified Safety Professional (CSP)\"]",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 15 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 15 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 35,
+    "name": "Carley Ebert",
+    "email": "carley.ebert@yahoo.com",
+    "phone": "+1-620-764-6345",
+    "experience_years": 14,
+    "skills": "[\"Lean Manufacturing\",\"Equipment Maintenance\",\"Quality Control\",\"Waste Management\",\"Team Leadership\",\"Conflict Resolution\",\"Sustainability Reporting\",\"Carbon Footprint Reduction\"]",
+    "education": "Bachelor of Business Administration",
+    "certifications": "[\"OSHA Safety Certification\",\"Lean Six Sigma Black Belt\"]",
+    "crisis_management_score": 79.86,
+    "sustainability_score": 69.81,
+    "team_motivation_score": 100,
+    "total_score": 83.22,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, good sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 36,
+    "name": "Benton Botsford",
+    "email": "benton.botsford84@yahoo.com",
+    "phone": "+1-672-657-3091",
+    "experience_years": 3,
+    "skills": "[\"Process Optimization\",\"Waste Management\",\"Recycling Operations\",\"Strategic Planning\",\"Team Leadership\",\"Budget Management\",\"Conflict Resolution\",\"Circular Economy\",\"Sustainability Reporting\"]",
+    "education": "Bachelor of Business Administration",
+    "certifications": "[\"Lean Six Sigma Black Belt\",\"Solid Waste Association of North America (SWANA)\"]",
+    "crisis_management_score": 30.2,
+    "sustainability_score": 66.53,
+    "team_motivation_score": 74.46,
+    "total_score": 57.06,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "id": 37,
+    "name": "Shanny Upton",
+    "email": "shanny.upton21@yahoo.com",
+    "phone": "+1-499-505-1110",
+    "experience_years": 13,
+    "skills": "[\"Six Sigma\",\"Material Sorting\",\"Communication\",\"Conflict Resolution\",\"Team Leadership\",\"Employee Training\",\"Life Cycle Assessment\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"Lean Six Sigma Black Belt\",\"OSHA Safety Certification\",\"Solid Waste Association of North America (SWANA)\",\"Certified Recycling Professional (CRP)\",\"Project Management Professional (PMP)\",\"ISO 14001 Lead Auditor\"]",
+    "crisis_management_score": 70.03,
+    "sustainability_score": 91.73,
+    "team_motivation_score": 100,
+    "total_score": 87.25,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 13 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 13 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 38,
+    "name": "Hermina Gulgowski",
+    "email": "hermina.gulgowski@yahoo.com",
+    "phone": "+1-791-248-9067",
+    "experience_years": 3,
+    "skills": "[\"Material Sorting\",\"Quality Control\",\"Equipment Maintenance\",\"Lean Manufacturing\",\"Contamination Control\",\"Production Planning\",\"Employee Training\",\"Stakeholder Engagement\",\"Strategic Planning\",\"Circular Economy\",\"Climate Action\",\"Environmental Impact Assessment\"]",
+    "education": "Master of Science in Environmental Management",
+    "certifications": "[\"Project Management Professional (PMP)\"]",
+    "crisis_management_score": 25,
+    "sustainability_score": 53.86,
+    "team_motivation_score": 71.8,
+    "total_score": 50.22,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "id": 39,
+    "name": "Iva Gibson",
+    "email": "iva_gibson@gmail.com",
+    "phone": "+1-693-260-8320",
+    "experience_years": 17,
+    "skills": "[\"Production Planning\",\"Material Sorting\",\"Six Sigma\",\"Stakeholder Engagement\",\"Performance Management\",\"Decision Making\",\"Strategic Planning\",\"Conflict Resolution\",\"Resource Efficiency\",\"Sustainability Reporting\",\"Zero Waste Programs\",\"Life Cycle Assessment\"]",
+    "education": "Master of Business Administration",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"Lean Six Sigma Black Belt\",\"Certified Hazardous Materials Manager (CHMM)\",\"Project Management Professional (PMP)\"]",
+    "crisis_management_score": 78.51,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "total_score": 92.84,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "id": 40,
+    "name": "Leopold Runte",
+    "email": "leopold_runte@hotmail.com",
+    "phone": "+1-214-806-9743",
+    "experience_years": 3,
+    "skills": "[\"Waste Management\",\"Contamination Control\",\"Lean Manufacturing\",\"Material Sorting\",\"Recycling Operations\",\"Production Planning\",\"Decision Making\",\"Strategic Planning\",\"Resource Efficiency\"]",
+    "education": "Bachelor of Science in Environmental Engineering",
+    "certifications": "[\"ISO 14001 Lead Auditor\",\"OSHA Safety Certification\"]",
+    "crisis_management_score": 41.81,
+    "sustainability_score": 65.86,
+    "team_motivation_score": 41.81,
+    "total_score": 49.83,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "ISO 14001 certification demonstrates environmental management expertise"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and emerging team motivation capabilities."
+    }
+  }
+]

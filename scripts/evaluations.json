@@ -1,0 +1,792 @@
+[
+  {
+    "candidate_id": 1,
+    "candidate_name": "Felipa Swaniawski",
+    "crisis_management_score": 47.2,
+    "sustainability_score": 83.26,
+    "team_motivation_score": 86.83,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 2,
+    "candidate_name": "Luz Ryan",
+    "crisis_management_score": 53.53,
+    "sustainability_score": 53.69,
+    "team_motivation_score": 45.38,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 3,
+    "candidate_name": "Carmine Conn",
+    "crisis_management_score": 56.87,
+    "sustainability_score": 48.52,
+    "team_motivation_score": 40.07,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "Limited industry experience may require additional mentoring",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 2 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 4,
+    "candidate_name": "Alene Morissette",
+    "crisis_management_score": 33.53,
+    "sustainability_score": 68.01,
+    "team_motivation_score": 51.36,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 5,
+    "candidate_name": "Bessie Feil-Lehner",
+    "crisis_management_score": 85.31,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 12 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 12 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 6,
+    "candidate_name": "Kayli Ratke-Howe",
+    "crisis_management_score": 68.13,
+    "sustainability_score": 100,
+    "team_motivation_score": 81.74,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 7,
+    "candidate_name": "Vidal Williamson",
+    "crisis_management_score": 73.73,
+    "sustainability_score": 100,
+    "team_motivation_score": 68.41,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 8,
+    "candidate_name": "Alejandra Ferry",
+    "crisis_management_score": 88.66,
+    "sustainability_score": 90.81,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 11 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 11 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 9,
+    "candidate_name": "Katlynn Wunsch-Ondricka",
+    "crisis_management_score": 83.82,
+    "sustainability_score": 100,
+    "team_motivation_score": 84.36,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 10,
+    "candidate_name": "Pink Kiehn",
+    "crisis_management_score": 54.42,
+    "sustainability_score": 27.44,
+    "team_motivation_score": 86.66,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 5 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications"
+        ]
+      },
+      "overall_assessment": "Based on 5 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 11,
+    "candidate_name": "Jacinthe Paucek",
+    "crisis_management_score": 59.77,
+    "sustainability_score": 83.98,
+    "team_motivation_score": 80.47,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 8 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 8 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 12,
+    "candidate_name": "Veda Friesen",
+    "crisis_management_score": 53.6,
+    "sustainability_score": 30.73,
+    "team_motivation_score": 41.69,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 13,
+    "candidate_name": "Lizeth Kulas",
+    "crisis_management_score": 41.45,
+    "sustainability_score": 82.81,
+    "team_motivation_score": 63.34,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 6 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 6 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 14,
+    "candidate_name": "Gabrielle Torp",
+    "crisis_management_score": 84.3,
+    "sustainability_score": 97.03,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 15 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 15 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 15,
+    "candidate_name": "Charlene Batz",
+    "crisis_management_score": 94.38,
+    "sustainability_score": 93.54,
+    "team_motivation_score": 94.22,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 12 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 12 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 16,
+    "candidate_name": "Reuben Dooley",
+    "crisis_management_score": 87.03,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 17,
+    "candidate_name": "Vida Strosin",
+    "crisis_management_score": 67.72,
+    "sustainability_score": 100,
+    "team_motivation_score": 91.45,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 18,
+    "candidate_name": "Adah Ratke",
+    "crisis_management_score": 84.46,
+    "sustainability_score": 96.49,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 19,
+    "candidate_name": "Leopold Lueilwitz",
+    "crisis_management_score": 76.47,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 16 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 16 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 20,
+    "candidate_name": "Emmalee MacGyver",
+    "crisis_management_score": 72.2,
+    "sustainability_score": 100,
+    "team_motivation_score": 94.88,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 19 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 19 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 21,
+    "candidate_name": "Darion Kirlin",
+    "crisis_management_score": 73.72,
+    "sustainability_score": 78.17,
+    "team_motivation_score": 75.57,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 22,
+    "candidate_name": "Estelle Beatty",
+    "crisis_management_score": 45.2,
+    "sustainability_score": 98.35,
+    "team_motivation_score": 76.52,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 10 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 10 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 23,
+    "candidate_name": "Mohammad Sipes",
+    "crisis_management_score": 45.23,
+    "sustainability_score": 100,
+    "team_motivation_score": 85.26,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 13 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 13 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 24,
+    "candidate_name": "Jaiden Ritchie",
+    "crisis_management_score": 71.68,
+    "sustainability_score": 76.53,
+    "team_motivation_score": 76.73,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 8 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 8 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 25,
+    "candidate_name": "Davon McDermott",
+    "crisis_management_score": 25,
+    "sustainability_score": 90.56,
+    "team_motivation_score": 54.01,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "Limited industry experience may require additional mentoring",
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 2 years of experience and skills profile, this candidate shows developing crisis management, excellent sustainability knowledge, and emerging team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 26,
+    "candidate_name": "Raina Bauch",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 99.25,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 9 years of relevant experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 9 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 27,
+    "candidate_name": "Vilma Wuckert",
+    "crisis_management_score": 95.2,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 18 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 18 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 28,
+    "candidate_name": "Liliana Pollich",
+    "crisis_management_score": 93.86,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 29,
+    "candidate_name": "Clyde O'Reilly",
+    "crisis_management_score": 67.05,
+    "sustainability_score": 72.95,
+    "team_motivation_score": 91.71,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Solid 7 years of relevant experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 7 years of experience and skills profile, this candidate shows adequate crisis management, good sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 30,
+    "candidate_name": "Teagan Bartell",
+    "crisis_management_score": 91.98,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 31,
+    "candidate_name": "Hardy Moen",
+    "crisis_management_score": 92.03,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 20 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 20 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 32,
+    "candidate_name": "Cordie Herman",
+    "crisis_management_score": 79.54,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 33,
+    "candidate_name": "Shad Walker",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 18 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 18 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 34,
+    "candidate_name": "Hollie Bashirian",
+    "crisis_management_score": 100,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 15 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 15 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 35,
+    "candidate_name": "Carley Ebert",
+    "crisis_management_score": 79.86,
+    "sustainability_score": 69.81,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 14 years of industry experience",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 14 years of experience and skills profile, this candidate shows strong crisis management, good sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 36,
+    "candidate_name": "Benton Botsford",
+    "crisis_management_score": 30.2,
+    "sustainability_score": 66.53,
+    "team_motivation_score": 74.46,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities",
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 37,
+    "candidate_name": "Shanny Upton",
+    "crisis_management_score": 70.03,
+    "sustainability_score": 91.73,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 13 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills",
+          "Strong leadership and communication capabilities"
+        ],
+        "concerns": []
+      },
+      "overall_assessment": "Based on 13 years of experience and skills profile, this candidate shows adequate crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 38,
+    "candidate_name": "Hermina Gulgowski",
+    "crisis_management_score": 25,
+    "sustainability_score": 53.86,
+    "team_motivation_score": 71.8,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Demonstrates strong sustainability mindset"
+        ],
+        "concerns": [
+          "No formal safety certifications identified",
+          "Crisis management capabilities could be strengthened",
+          "Limited sustainability-focused experience or certifications"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, basic sustainability knowledge, and solid team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 39,
+    "candidate_name": "Iva Gibson",
+    "crisis_management_score": 78.51,
+    "sustainability_score": 100,
+    "team_motivation_score": 100,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "Extensive 17 years of industry experience",
+          "ISO 14001 certification demonstrates environmental management expertise",
+          "Lean Six Sigma certification indicates process optimization skills"
+        ],
+        "concerns": [
+          "No formal safety certifications identified"
+        ]
+      },
+      "overall_assessment": "Based on 17 years of experience and skills profile, this candidate shows strong crisis management, excellent sustainability knowledge, and exceptional team motivation capabilities."
+    }
+  },
+  {
+    "candidate_id": 40,
+    "candidate_name": "Leopold Runte",
+    "crisis_management_score": 41.81,
+    "sustainability_score": 65.86,
+    "team_motivation_score": 41.81,
+    "ai_feedback": {
+      "crisis_management": {
+        "strengths": [
+          "ISO 14001 certification demonstrates environmental management expertise"
+        ],
+        "concerns": [
+          "Crisis management capabilities could be strengthened",
+          "Team leadership experience may need development"
+        ]
+      },
+      "overall_assessment": "Based on 3 years of experience and skills profile, this candidate shows developing crisis management, good sustainability knowledge, and emerging team motivation capabilities."
+    }
+  }
+]
